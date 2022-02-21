@@ -10,7 +10,7 @@ Where
 
 ## Specific example
 
-Let's say we have a simple method in Java to concatenate two strings:
+Let's say we have a simple method in Java to concatenate two strings (in StringOperations.java file):
 ``` java
 public class StringOperations {
     public static String ConcatenateStrings(String Str1, String Str2)
