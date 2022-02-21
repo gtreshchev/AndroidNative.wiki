@@ -12,7 +12,9 @@ Where
 
 Let's say we have a simple method in Java to concatenate two strings (in StringOperations.java file):
 ``` java
+@Keep
 public class StringOperations {
+    @Keep
     public static String ConcatenateStrings(String Str1, String Str2)
     {
         String ReturnString = Str1 + Str2;
