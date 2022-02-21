@@ -3,10 +3,10 @@ This is how the syntax for calling a Java method looks like:
 AndroidNativeUtils::CallJavaStaticMethod<RETURN_TYPE>(CLASS_NAME, METHOD_NAME, ARGUMENTS);
 ```
 Where
-* RETURN_TYPE – return type
-* CLASS_NAME – Java class name
-* METHOD_NAME – Java method name
-* ARGUMENTS – arguments to pass ([List of supported types](https://github.com/gtreshchev/AndroidNative/wiki/List-of-supported-types))
+* **RETURN_TYPE** – return type
+* **CLASS_NAME** – Java class name
+* **METHOD_NAME** – Java method name
+* **ARGUMENTS** – arguments to pass ([List of supported types](https://github.com/gtreshchev/AndroidNative/wiki/List-of-supported-types))
 
 ## Specific example
 
