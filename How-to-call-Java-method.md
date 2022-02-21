@@ -6,7 +6,7 @@ Where
 * **RETURN_TYPE** – return type
 * **CLASS_NAME** – Java class name
 * **METHOD_NAME** – Java method name
-* **ARGUMENTS** – arguments to pass ([List of supported types](https://github.com/gtreshchev/AndroidNative/wiki/List-of-supported-types))
+* **ARGUMENTS** – arguments to pass ([list of supported arguments](https://github.com/gtreshchev/AndroidNative/wiki/List-of-supported-arguments))
 
 ## Specific example
 
