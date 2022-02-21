@@ -14,10 +14,12 @@ Java:
 ```java
 @Keep
 public class DeviceInfo {
+
     @Keep
     public static String GetUniqueID(Activity activity) {
     	return Settings.Secure.getString(activity.getContentResolver(), Settings.Secure.ANDROID_ID);
     }
+
 }
 ```
 
