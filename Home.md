@@ -3,7 +3,7 @@
 Android Native is a plugin that makes it easy to call Java functions via JNI from Unreal Engine C++.
 
 ## How to install
-Select and download [the release](https://github.com/gtreshchev/AndroidNative/releases) for the required engine version, extract the archive into your plugins project folder to get the following path: **"[ProjectName] / Plugins / AndroidNative"**.
+Select and download [the release](https://github.com/gtreshchev/AndroidNative/releases) for the required engine version, extract the archive into your plugins project folder to get the following path: **"[ProjectName] / Plugins / AndroidNative"**. Afterward, regenerate the project files and rebuild the project.
 
 ## Basic internal description
 The plugin uses JNI (Java Native Interface) to communicate C++ with Java.
