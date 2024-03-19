@@ -10,7 +10,7 @@ The plugin uses JNI (Java Native Interface) to communicate C++ with Java.
 
 ## Java method call example
 
-Java:
+Java (placed [here](https://github.com/gtreshchev/AndroidNative/tree/main/Source/AndroidNative/Private/Java))
 ```java
 @Keep
 public class DeviceInfo {
